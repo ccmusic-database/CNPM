@@ -42,7 +42,6 @@ jobs:
 
       # Step 4: 更新 HF SDK
       - name: Check HuggingFace SDK Update
-        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         uses: worm-holes/upd-hf-space-sdk-action@main
         with:
           token: ${{ secrets.HF_TOKEN }}
@@ -50,7 +49,6 @@ jobs:
 
       # Step 5: 更新 ModelScope SDK
       - name: Check ModelScope SDK Update
-        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         uses: worm-holes/upd-ms-studio-sdk-action@main
         with:
           token: ${{ secrets.MS_TOKEN }}
