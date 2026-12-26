@@ -1,6 +1,6 @@
 # 中国民族五声调式识别器 WebUI
-[![license](https://img.shields.io/github/license/monetjoe/CNPM.svg)](./LICENSE)
-[![auto-sync](https://github.com/monetjoe/CNPM/actions/workflows/auto-sync.yml/badge.svg)](https://github.com/monetjoe/CNPM/actions/workflows/auto-sync.yml)
+[![license](https://img.shields.io/github/license/ccmusic-database/CNPM.svg)](./LICENSE)
+[![auto-sync](https://github.com/ccmusic-database/CNPM/actions/workflows/auto-sync.yml/badge.svg)](https://github.com/ccmusic-database/CNPM/actions/workflows/auto-sync.yml)
 [![hf](https://img.shields.io/badge/huggingface-CNPM-ffd21e.svg)](https://huggingface.co/spaces/ccmusic-database/CNPM)
 [![ms](https://img.shields.io/badge/modelscope-CNPM-624aff.svg)](https://modelscope.cn/studios/ccmusic-database/CNPM)
 
